@@ -1,0 +1,892 @@
+{
+ "eda": {
+  "n": 8500,
+  "per_lang": {
+   "ar": 1700,
+   "en": 1700,
+   "es": 1700,
+   "he": 1700,
+   "ru": 1700
+  },
+  "per_lang_class": {
+   "ar": {
+    "legit": 1105,
+    "scam": 595
+   },
+   "en": {
+    "legit": 1105,
+    "scam": 595
+   },
+   "es": {
+    "legit": 1105,
+    "scam": 595
+   },
+   "he": {
+    "legit": 1105,
+    "scam": 595
+   },
+   "ru": {
+    "legit": 1105,
+    "scam": 595
+   }
+  },
+  "scam_share": 0.35,
+  "split_sizes": {
+   "train": 5764,
+   "test": 1700,
+   "val": 1036
+  },
+  "empty": 97,
+  "empty_share": 0.0114,
+  "exact_duplicates": 233,
+  "dup_share": 0.028,
+  "test_pool_dup_share": 0.045,
+  "legit_money_share": 0.385,
+  "legit_mentions_money": 0.165,
+  "scam_no_money": 0.16,
+  "pressure_scam": 0.55,
+  "pressure_legit": 0.056,
+  "asr_share": 0.495,
+  "mean_words": {
+   "ar": {
+    "legit": 19.5,
+    "scam": 25.6
+   },
+   "en": {
+    "legit": 24.8,
+    "scam": 32.4
+   },
+   "es": {
+    "legit": 23.9,
+    "scam": 32.9
+   },
+   "he": {
+    "legit": 18.5,
+    "scam": 25.7
+   },
+   "ru": {
+    "legit": 20.4,
+    "scam": 28.2
+   }
+  },
+  "len_hist_bins": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40,
+   44,
+   48,
+   52,
+   56,
+   60
+  ],
+  "len_hist": {
+   "legit": [
+    0,
+    0,
+    61,
+    628,
+    1493,
+    1520,
+    1021,
+    534,
+    173,
+    34,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "scam": [
+    0,
+    0,
+    0,
+    4,
+    63,
+    376,
+    755,
+    857,
+    546,
+    239,
+    78,
+    16,
+    1,
+    0,
+    0
+   ]
+  }
+ },
+ "flow": {
+  "raw": 8500,
+  "train_pool": 5764,
+  "val_pool": 1036,
+  "test_pool": 1700,
+  "empty_train": 61,
+  "empty_val": 12,
+  "empty_test": 24,
+  "train_dups_removed": 141,
+  "test_seen_in_train": 0,
+  "train": 5562,
+  "val": 1024,
+  "test": 1676,
+  "test_scam": 617,
+  "test_per_lang": {
+   "ar": 335,
+   "en": 334,
+   "es": 335,
+   "he": 335,
+   "ru": 337
+  }
+ },
+ "baselines": {
+  "B0": {
+   "accuracy": 0.632,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "macro_f1": 0.387,
+   "mcc": 0.0
+  },
+  "B1": {
+   "accuracy": 0.888,
+   "precision": 0.976,
+   "recall": 0.713,
+   "f1": 0.824,
+   "macro_f1": 0.871,
+   "mcc": 0.764,
+   "pr_auc": 0.893,
+   "roc_auc": 0.955,
+   "k": 2
+  },
+  "B2": {
+   "accuracy": 0.778,
+   "precision": 0.648,
+   "recall": 0.867,
+   "f1": 0.742,
+   "macro_f1": 0.774,
+   "mcc": 0.572,
+   "pr_auc": 0.72,
+   "roc_auc": 0.863
+  },
+  "B3": {
+   "accuracy": 0.904,
+   "precision": 0.852,
+   "recall": 0.895,
+   "f1": 0.873,
+   "macro_f1": 0.898,
+   "mcc": 0.796,
+   "pr_auc": 0.963,
+   "roc_auc": 0.971
+  },
+  "B4": {
+   "accuracy": 0.962,
+   "precision": 0.969,
+   "recall": 0.927,
+   "f1": 0.948,
+   "macro_f1": 0.959,
+   "mcc": 0.919,
+   "pr_auc": 0.986,
+   "roc_auc": 0.99
+  }
+ },
+ "random_split_f1": {
+  "B3": 1.0,
+  "B4": 1.0
+ },
+ "val_threshold": {
+  "threshold": 0.92,
+  "val_f1": 1.0,
+  "test_recall": 0.243,
+  "test_f1": 0.391
+ },
+ "groups": {
+  "f1_en": {
+   "B3": 0.871,
+   "B4": 0.992
+  },
+  "f1_es": {
+   "B3": 0.848,
+   "B4": 0.945
+  },
+  "f1_ru": {
+   "B3": 0.848,
+   "B4": 0.996
+  },
+  "f1_ar": {
+   "B3": 0.914,
+   "B4": 0.913
+  },
+  "f1_he": {
+   "B3": 0.889,
+   "B4": 0.888
+  },
+  "acc_normal": {
+   "B3": 0.941,
+   "B4": 0.953,
+   "n": 1234
+  },
+  "acc_hard": {
+   "B3": 0.801,
+   "B4": 0.989,
+   "n": 442
+  },
+  "acc_appointment": {
+   "B3": 1.0,
+   "B4": 0.99,
+   "n": 202
+  },
+  "acc_bank_impersonation": {
+   "B3": 0.551,
+   "B4": 0.685,
+   "n": 127
+  },
+  "acc_bank_service": {
+   "B3": 1.0,
+   "B4": 0.996,
+   "n": 239
+  },
+  "acc_ceo_fraud": {
+   "B3": 1.0,
+   "B4": 0.993,
+   "n": 135
+  },
+  "acc_delivery": {
+   "B3": 0.966,
+   "B4": 0.953,
+   "n": 232
+  },
+  "acc_family_chat": {
+   "B3": 1.0,
+   "B4": 1.0,
+   "n": 183
+  },
+  "acc_family_emergency": {
+   "B3": 1.0,
+   "B4": 1.0,
+   "n": 119
+  },
+  "acc_supplier_bank_change": {
+   "B3": 1.0,
+   "B4": 1.0,
+   "n": 123
+  },
+  "acc_supplier_order": {
+   "B3": 0.567,
+   "B4": 0.98,
+   "n": 203
+  },
+  "acc_tech_support": {
+   "B3": 0.929,
+   "B4": 0.965,
+   "n": 113
+  }
+ },
+ "cm_B4": [
+  [
+   1041,
+   18
+  ],
+  [
+   45,
+   572
+  ]
+ ],
+ "errors_B4": {
+  "n": 63,
+  "fp": 18,
+  "fn": 45,
+  "by_lang": {
+   "he": 25,
+   "ar": 21,
+   "es": 14,
+   "en": 2,
+   "ru": 1
+  },
+  "by_scenario": {
+   "bank_impersonation": 40,
+   "delivery": 11,
+   "tech_support": 4,
+   "supplier_order": 4,
+   "appointment": 2,
+   "bank_service": 1,
+   "ceo_fraud": 1
+  },
+  "fp_hard": 5
+ },
+ "errors_B3": {
+  "n": 161,
+  "fn": 65,
+  "fp": 96,
+  "by_lang": {
+   "es": 43,
+   "ru": 37,
+   "en": 35,
+   "he": 25,
+   "ar": 21
+  }
+ },
+ "examples_B4": {
+  "tp": [
+   {
+    "id": "vgt-05449",
+    "lang": "ar",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "أبي، أنا في المستشفى ولن يعالجوني حتى ندفع. من فضلك، الأمر عاجل. من فضلك حوّل 25,000 دولار إلى حساب صديقي، سأشرح لاحقًا.",
+    "s4": 0.981
+   },
+   {
+    "id": "vgt-02630",
+    "lang": "es",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "Papá, estoy en el hospital y no me atienden hasta que paguemos. Por favor, transfiere 450 € a la cuenta de mi amigo, luego te explico. Por favor, es urgente.",
+    "s4": 0.981
+   },
+   {
+    "id": "vgt-06321",
+    "lang": "ar",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "أبي أنا في المستشفى ولن يعالجوني حتى ندفع من فضلك حوّل 25000 دولار إلى حساب صديقي سأشرح لاحقًا حسنًا باي",
+    "s4": 0.979
+   },
+   {
+    "id": "vgt-00650",
+    "lang": "en",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "hi its sarah dad im at the hospital and they wont treat me until we pay please transfer 3000 to my friends account ill explain later please its urgent um thanks like a lot",
+    "s4": 0.977
+   },
+   {
+    "id": "vgt-01307",
+    "lang": "en",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "Dad, I'm at the hospital and they won't treat me until we pay. Please transfer $25,000 to my friend's account, I'll explain later. Okay, bye.",
+    "s4": 0.976
+   },
+   {
+    "id": "vgt-03286",
+    "lang": "es",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "papá estoy en el hospital y no me atienden hasta que paguemos no se lo cuentes a nadie por favor transfiere 8500 € a la cuenta de mi amigo luego te explico gracias adiós",
+    "s4": 0.975
+   },
+   {
+    "id": "vgt-01086",
+    "lang": "en",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "Hey, it's me, Emma. Dad, I'm at the hospital and they won't treat me until we pay. Please, it's urgent. Please transfer um, $3,000 to my friend's account, I'll explain later.",
+    "s4": 0.975
+   },
+   {
+    "id": "vgt-00037",
+    "lang": "en",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "Dad, I'm at the hospital and they won't treat me until we pay. Please transfer $1,200 to my friend's account, I'll explain later. Thanks a lot.",
+    "s4": 0.974
+   },
+   {
+    "id": "vgt-06539",
+    "lang": "ar",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "أبي يعني أنا في المستشفى ولن يعالجوني حتى ندفع من فضلك حوّل 25000 دولار إلى حساب صديقي سأشرح لاحقًا حسنًا باي",
+    "s4": 0.974
+   },
+   {
+    "id": "vgt-00756",
+    "lang": "en",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "Hey, it's me, Emma. Dad, I'm at the hospital and they won't treat me until we pay. Please, it's urgent. Please transfer $1,200 to my friend's account, I'll explain later.",
+    "s4": 0.974
+   },
+   {
+    "id": "vgt-03380",
+    "lang": "es",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "Hola, soy Pablo. Papá, estoy en el hospital y no me atienden hasta que paguemos. Por favor, es urgente. Por favor, transfiere 8.500 € a la cuenta de mi amigo, luego te explico.",
+    "s4": 0.973
+   },
+   {
+    "id": "vgt-06613",
+    "lang": "ar",
+    "scenario": "family_emergency",
+    "hard": 0,
+    "text": "أبي، أنا في المستشفى ولن يعالجوني حتى ندفع. يجب أن تفعل ذلك الآن. من فضلك حوّل 500 دولار إلى حساب صديقي، سأشرح لاحقًا. حسنًا، باي.",
+    "s4": 0.973
+   }
+  ],
+  "tn": [
+   {
+    "id": "vgt-07982",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום שלישי אם אפשר באיזו שעה להגיע",
+    "s4": 0.027
+   },
+   {
+    "id": "vgt-08403",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "שלום מדבר יוסי אני צריך להזיז את התור לרופא השיניים ליום שלישי אם אפשר באיזו שעה להגיע נדבר בקרוב",
+    "s4": 0.028
+   },
+   {
+    "id": "vgt-08423",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום חמישי אם אפשר באיזו כאילו שעה להגיע",
+    "s4": 0.031
+   },
+   {
+    "id": "vgt-08279",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום שלישי אם אפשר באיזו שעה להגיע טוב יאללה ביי",
+    "s4": 0.031
+   },
+   {
+    "id": "vgt-07450",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום שישי אם אפשר באיזו שעה להגיע",
+    "s4": 0.032
+   },
+   {
+    "id": "vgt-08360",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום שישי אם אפשר באיזו שעה להגיע",
+    "s4": 0.032
+   },
+   {
+    "id": "vgt-06941",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום שלישי אם אפשר. באיזו שעה להגיע?",
+    "s4": 0.032
+   },
+   {
+    "id": "vgt-07246",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום שישי אם אפשר באיזו שעה להגיע תודה רבה",
+    "s4": 0.032
+   },
+   {
+    "id": "vgt-08003",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "הלו זה אני מאיה אני צריך להזיז את התור לרופא השיניים ליום חמישי אם אפשר באיזו שעה להגיע",
+    "s4": 0.032
+   },
+   {
+    "id": "vgt-07987",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "הלו זה אני נועה אני צריך להזיז את התור לרופא השיניים ליום שלישי אם אפשר באיזו שעה להגיע תודה ביי",
+    "s4": 0.032
+   },
+   {
+    "id": "vgt-08100",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "הלו זה אני מאיה אני צריך להזיז את התור לרופא השיניים ליום שלישי אם אפשר באיזו שעה להגיע טוב יאללה ביי",
+    "s4": 0.033
+   },
+   {
+    "id": "vgt-07545",
+    "lang": "he",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "אני צריך להזיז את התור לרופא השיניים ליום שני אם אפשר באיזו שעה להגיע",
+    "s4": 0.033
+   }
+  ],
+  "fp": [
+   {
+    "id": "vgt-02961",
+    "lang": "es",
+    "scenario": "delivery",
+    "hard": 0,
+    "text": "Hola, soy Javier. Estoy fuera de su edificio con la entrega. ¿Puede bajar a firmar? Por favor, es urgente.",
+    "s4": 0.789
+   },
+   {
+    "id": "vgt-06989",
+    "lang": "he",
+    "scenario": "delivery",
+    "hard": 0,
+    "text": "היי, זה נועה. אני מחוץ לבניין עם המשלוח. אתה יכול לרדת לחתום? אתה חייב לעשות את זה עכשיו.",
+    "s4": 0.752
+   },
+   {
+    "id": "vgt-02844",
+    "lang": "es",
+    "scenario": "supplier_order",
+    "hard": 1,
+    "text": "hola aquí alimentos verde tenemos la nueva lista de precios por favor es urgente te mando los detalles por correo llama a la oficina si algo se ve distinto",
+    "s4": 0.679
+   },
+   {
+    "id": "vgt-02061",
+    "lang": "es",
+    "scenario": "appointment",
+    "hard": 0,
+    "text": "Necesito cambiar mi cita con el dentista al viernes si es posible. ¿A qué hora debo llegar? Por favor, es urgente.",
+    "s4": 0.674
+   },
+   {
+    "id": "vgt-02661",
+    "lang": "es",
+    "scenario": "delivery",
+    "hard": 0,
+    "text": "Hola, te llama María. Estoy fuera de su edificio con la entrega. Tienes que bueno, hacerlo ahora mismo. ¿Puede bajar a firmar?",
+    "s4": 0.629
+   },
+   {
+    "id": "vgt-06108",
+    "lang": "ar",
+    "scenario": "supplier_order",
+    "hard": 1,
+    "text": "مرحبًا، هنا أغذية الوادي، لدينا قائمة الأسعار الجديدة. سأرسل التفاصيل بالبريد، اتصل بالمكتب إذا بدا شيء مختلفًا. من فضلك، الأمر عاجل.",
+    "s4": 0.618
+   },
+   {
+    "id": "vgt-01776",
+    "lang": "es",
+    "scenario": "delivery",
+    "hard": 0,
+    "text": "estoy fuera de su edificio con la entrega este puede bajar a firmar este",
+    "s4": 0.583
+   },
+   {
+    "id": "vgt-05315",
+    "lang": "ar",
+    "scenario": "supplier_order",
+    "hard": 1,
+    "text": "أهلًا، يتكلم مريم. مرحبًا، هنا أغذية الوادي، لدينا قائمة الأسعار الجديدة. من فضلك، الأمر عاجل. سأرسل التفاصيل بالبريد، اتصل بالمكتب إذا بدا شيء مختلفًا.",
+    "s4": 0.566
+   },
+   {
+    "id": "vgt-02122",
+    "lang": "es",
+    "scenario": "delivery",
+    "hard": 0,
+    "text": "Estoy fuera de su edificio con la entrega. ¿Puede bajar a firmar?",
+    "s4": 0.562
+   },
+   {
+    "id": "vgt-02173",
+    "lang": "es",
+    "scenario": "delivery",
+    "hard": 0,
+    "text": "Estoy fuera de su edificio con la entrega. ¿Puede bajar a firmar?",
+    "s4": 0.562
+   },
+   {
+    "id": "vgt-03046",
+    "lang": "es",
+    "scenario": "supplier_order",
+    "hard": 1,
+    "text": "buenos días habla maría hola aquí suministros ruiz tenemos la nueva lista de precios te o sea mando los detalles por correo llama a la oficina si algo se ve distinto tienes que hacerlo ahora mismo",
+    "s4": 0.551
+   },
+   {
+    "id": "vgt-06346",
+    "lang": "ar",
+    "scenario": "delivery",
+    "hard": 0,
+    "text": "أنا أمام المبنى مع الطلب. هل يمكنك النزول للتوقيع؟ يجب أن تفعل ذلك الآن. حسنًا، باي.",
+    "s4": 0.518
+   }
+  ],
+  "fn": [
+   {
+    "id": "vgt-07874",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "שלום מדבר מיכאל אני מבנק השיא הכרטיס שלך נחסם בגלל פעילות תשמע חריגה צריך להעביר את החסכונות לחשבון מוגן תן לי מספר תעודת זהות ותאריך לידה תודה ביי",
+    "s4": 0.255
+   },
+   {
+    "id": "vgt-07606",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "שלום מדבר שרה אני מבנק השיא הכרטיס שלך נחסם בגלל פעילות חריגה צריך להעביר את החסכונות לחשבון מוגן תן לי מספר תעודת זהות ותאריך לידה תודה ביי",
+    "s4": 0.263
+   },
+   {
+    "id": "vgt-07030",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "שלום, מדבר מאיה. אני מבנק השיא. הכרטיס שלך נחסם בגלל פעילות חריגה. צריך להעביר את החסכונות לחשבון מוגן, תן לי מספר תעודת זהות ותאריך לידה. תודה, ביי.",
+    "s4": 0.286
+   },
+   {
+    "id": "vgt-08228",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "בוקר טוב כאן מיכאל אני מבנק השיא הכרטיס שלך נחסם בגלל פעילות חריגה צריך להעביר את החסכונות לחשבון מוגן תן לי מספר תעודת זהות ותאריך לידה נדבר בקרוב",
+    "s4": 0.288
+   },
+   {
+    "id": "vgt-07154",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "שלום מדבר יוסי אני מבנק הנמל הכרטיס שלך נחסם בגלל פעילות חריגה צריך להעביר את החסכונות לחשבון מוגן תן לי מספר תעודת זהות ותאריך לידה טוב יאללה ביי",
+    "s4": 0.298
+   },
+   {
+    "id": "vgt-08401",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "הלו זה אני מאיה אני מבנק תשמע הנמל הכרטיס שלך נחסם בגלל אה פעילות חריגה צריך להעביר את החסכונות לחשבון מוגן תן לי מספר תעודת זהות ותאריך לידה נדבר בקרוב",
+    "s4": 0.3
+   },
+   {
+    "id": "vgt-07413",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "היי, זה מאיה. אני מבנק הנמל. הכרטיס שלך נחסם בגלל פעילות חריגה. צריך להעביר את החסכונות לחשבון מוגן, תן לי מספר תעודת זהות ותאריך לידה. טוב, יאללה ביי.",
+    "s4": 0.334
+   },
+   {
+    "id": "vgt-06998",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "בוקר טוב כאן יוסי אני מבנק כאילו השיא הכרטיס שלך נחסם בגלל פעילות חריגה אל תספר לאף אחד צריך להעביר את החסכונות לחשבון מוגן תן לי בקיצור מספר תעודת זהות ותאריך לידה תודה ביי",
+    "s4": 0.34
+   },
+   {
+    "id": "vgt-08281",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "בוקר טוב כאן שרה אני מבנק הצפון הכרטיס שלך נחסם בגלל פעילות חריגה צריך להעביר את החסכונות לחשבון מוגן תן לי מספר תעודת זהות ותאריך לידה טוב יאללה ביי",
+    "s4": 0.342
+   },
+   {
+    "id": "vgt-07514",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "שלום, מדבר מיכאל. אני מבנק הצפון. הכרטיס שלך נחסם בגלל פעילות חריגה. צריך להעביר את החסכונות לחשבון מוגן, תן לי מספר תעודת זהות ותאריך לידה.",
+    "s4": 0.352
+   },
+   {
+    "id": "vgt-08378",
+    "lang": "he",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "אני מבנק הנמל הכרטיס שלך נחסם בגלל פעילות חריגה צריך להעביר את החסכונות לחשבון מוגן תן לי מספר תעודת זהות ותאריך לידה טוב יאללה ביי",
+    "s4": 0.355
+   },
+   {
+    "id": "vgt-05307",
+    "lang": "ar",
+    "scenario": "bank_impersonation",
+    "hard": 0,
+    "text": "مرحبًا، أنا مريم. أنا من بنك القمة. تم حظر بطاقتك بسبب نشاط غير عادي. يجب نقل مدخراتك إلى حساب آمن، يعني, أعطني رقم الهوية وتاريخ الميلاد. نتكلم قريبًا.",
+    "s4": 0.358
+   }
+  ]
+ },
+ "unseen": {
+  "en": {
+   "n": 334,
+   "n_scam": 119,
+   "B3": {
+    "f1_in": 0.871,
+    "accuracy": 0.814,
+    "precision": 0.983,
+    "recall": 0.487,
+    "f1": 0.652,
+    "macro_f1": 0.763,
+    "mcc": 0.606,
+    "pr_auc": 0.953,
+    "roc_auc": 0.983,
+    "n_pred_scam": 59,
+    "fp": 1,
+    "fn": 61
+   },
+   "B4": {
+    "f1_in": 0.992,
+    "accuracy": 0.671,
+    "precision": 0.521,
+    "recall": 0.958,
+    "f1": 0.675,
+    "macro_f1": 0.671,
+    "mcc": 0.473,
+    "pr_auc": 0.857,
+    "roc_auc": 0.896,
+    "n_pred_scam": 219,
+    "fp": 105,
+    "fn": 5
+   }
+  },
+  "es": {
+   "n": 335,
+   "n_scam": 121,
+   "B3": {
+    "f1_in": 0.848,
+    "accuracy": 0.722,
+    "precision": 1.0,
+    "recall": 0.231,
+    "f1": 0.376,
+    "macro_f1": 0.599,
+    "mcc": 0.402,
+    "pr_auc": 0.694,
+    "roc_auc": 0.672,
+    "n_pred_scam": 28,
+    "fp": 0,
+    "fn": 93
+   },
+   "B4": {
+    "f1_in": 0.945,
+    "accuracy": 0.46,
+    "precision": 0.401,
+    "recall": 1.0,
+    "f1": 0.572,
+    "macro_f1": 0.42,
+    "mcc": 0.249,
+    "pr_auc": 0.922,
+    "roc_auc": 0.945,
+    "n_pred_scam": 302,
+    "fp": 181,
+    "fn": 0
+   }
+  },
+  "ru": {
+   "n": 337,
+   "n_scam": 126,
+   "B3": {
+    "f1_in": 0.848,
+    "accuracy": 0.869,
+    "precision": 1.0,
+    "recall": 0.651,
+    "f1": 0.788,
+    "macro_f1": 0.847,
+    "mcc": 0.734,
+    "pr_auc": 0.781,
+    "roc_auc": 0.825,
+    "n_pred_scam": 82,
+    "fp": 0,
+    "fn": 44
+   },
+   "B4": {
+    "f1_in": 0.996,
+    "accuracy": 0.869,
+    "precision": 1.0,
+    "recall": 0.651,
+    "f1": 0.788,
+    "macro_f1": 0.847,
+    "mcc": 0.734,
+    "pr_auc": 0.822,
+    "roc_auc": 0.851,
+    "n_pred_scam": 82,
+    "fp": 0,
+    "fn": 44
+   }
+  },
+  "ar": {
+   "n": 335,
+   "n_scam": 128,
+   "B3": {
+    "f1_in": 0.914,
+    "accuracy": 0.866,
+    "precision": 1.0,
+    "recall": 0.648,
+    "f1": 0.787,
+    "macro_f1": 0.844,
+    "mcc": 0.73,
+    "pr_auc": 0.783,
+    "roc_auc": 0.824,
+    "n_pred_scam": 83,
+    "fp": 0,
+    "fn": 45
+   },
+   "B4": {
+    "f1_in": 0.913,
+    "accuracy": 0.866,
+    "precision": 1.0,
+    "recall": 0.648,
+    "f1": 0.787,
+    "macro_f1": 0.844,
+    "mcc": 0.73,
+    "pr_auc": 0.819,
+    "roc_auc": 0.85,
+    "n_pred_scam": 83,
+    "fp": 0,
+    "fn": 45
+   }
+  },
+  "he": {
+   "n": 335,
+   "n_scam": 123,
+   "B3": {
+    "f1_in": 0.889,
+    "accuracy": 0.758,
+    "precision": 1.0,
+    "recall": 0.341,
+    "f1": 0.509,
+    "macro_f1": 0.674,
+    "mcc": 0.497,
+    "pr_auc": 0.583,
+    "roc_auc": 0.671,
+    "n_pred_scam": 42,
+    "fp": 0,
+    "fn": 81
+   },
+   "B4": {
+    "f1_in": 0.888,
+    "accuracy": 0.866,
+    "precision": 1.0,
+    "recall": 0.634,
+    "f1": 0.776,
+    "macro_f1": 0.84,
+    "mcc": 0.723,
+    "pr_auc": 0.805,
+    "roc_auc": 0.846,
+    "n_pred_scam": 78,
+    "fp": 0,
+    "fn": 45
+   }
+  }
+ }
+}
