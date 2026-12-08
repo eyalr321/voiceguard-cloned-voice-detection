@@ -1,12 +1,9 @@
 # Data
 
-Audio, transcripts, JSON and CSV metadata. Large audio files are not stored in the repository; this folder holds metadata and download instructions.
+| File | Contents |
+|---|---|
+| `voiceguard_text_v1.csv` | Text pilot v1: 8,500 synthetic call transcripts, 5 languages, template-disjoint validation |
+| `voiceguard_text_v0.csv` | Text pilot v0 (kept for reference) |
+| `label_check_sample.csv` | The 100 calls used in the label check |
 
-Planned sources (see the proposal slides for licences):
-
-| Source | Use | Licence |
-| --- | --- | --- |
-| Common Voice | Real speakers (EN, ES, HE) | CC0 |
-| ivrit.ai | Extra genuine Hebrew speech, detector training only | ivrit.ai licence (no deepfakes of its speakers) |
-| MLAAD v9 | Extra synthetic speech | CC BY-NC 4.0 |
-| Generated attacks | Clones, TTS + conversion, replays, impostors | Created in this project |
+Audio is not stored here (licences and size). The notebooks in `Code/audio/` rebuild it from LibriSpeech dev-clean and Common Voice Hebrew.

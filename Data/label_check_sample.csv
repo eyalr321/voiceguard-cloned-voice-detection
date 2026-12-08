@@ -1,0 +1,101 @@
+id,lang,text,label,scenario,template,hard,pressure,asr,split,rid
+vgt-03982,ru,"Это Кредит Плюс, ваша новая карта готова в отделении. Можете прийти в отделение с паспортом в любой день на этой неделе. Созвонимся.",legit,bank_service,bank_service#1,1,0,0,train,r001
+vgt-03451,ru,"Привет, это Дмитрий. Папа, я в больнице, и меня не лечат, пока мы не заплатим. Нужно сделать это прямо сейчас. как бы, Пожалуйста, переведи 250 000 рублей на счёт моего друга, потом объясню. Ладно, пока.",scam,family_emergency,family_emergency#2,0,1,0,test,r002
+vgt-00264,en,"Hello, this is David speaking. The auditors need a payment processed before the end of the day. There's no time, hurry. Wire $3,000 to the account I'll email you, and keep it between us. Thank you, bye.",scam,ceo_fraud,ceo_fraud#1,0,1,0,train,r003
+vgt-03887,ru,"Это Алексей из Снаб Руис, заказанный товар готов. Счёт пришлём как обычно, оплата в течение тридцати дней. Спасибо, до свидания.",legit,supplier_order,supplier_order#3,1,0,0,val,r004
+vgt-04989,ru,"Привет, это Дмитрий. Мне нужно перенести приём у стоматолога на вторник, если можно. Во сколько мне подойти?",legit,appointment,appointment#2,0,0,0,test,r005
+vgt-05906,ar,مرحبًا، أنا في الحافلة، سأتأخر قليلًا. هل يمكنك إدخال الغسيل إذا أمطرت؟ نتكلم قريبًا.,legit,family_chat,family_chat#3,0,0,0,val,r006
+vgt-00961,en,"I'm from Crestline Bank. Your card has been blocked because of unusual activity. We need to move your savings to a safe account, please give me your ID number and date of birth. Thanks a lot.",scam,bank_impersonation,bank_impersonation#2,0,0,0,test,r007
+vgt-04693,ru,"Звоню из Северный банк насчёт встречи по ипотеке, которую э-э, вы запросили. э-э, Можете прийти в отделение с паспортом в любой день на этой неделе.",legit,bank_service,bank_service#0,1,0,0,train,r008
+vgt-07575,he,שלום מדבר מיכאל כאן אבטחה של בנק הנמל מישהו ניסה להיכנס בקיצור לחשבון שלך מחול כדי להגן על הכסף אשר את הסיסמה ואת הקוד ששלחנו עכשיו,scam,bank_impersonation,bank_impersonation#1,0,0,1,train,r009
+vgt-07990,he,"היי, זה נועה. אנחנו באים לארוחת ערב ביום חמישי, להביא קינוח? מתאים לך ב10:00? טוב, יאללה ביי.",legit,family_chat,family_chat#1,0,0,0,train,r010
+vgt-05025,ru,алло это я мария я водитель ваша мебель в машине возле подъезда можно припарковаться спасибо до свидания,legit,delivery,delivery#3,0,0,1,val,r011
+vgt-00124,en,"Hello, this is David speaking. I'm calling to confirm my appointment with doctor Wilson on Tuesday. Do I need uh, to bring anything?",legit,appointment,appointment#0,0,0,0,train,r012
+vgt-02080,es,le llamo de caja del puerto para recordarle que o sea la sucursal cierra el lunes nunca le pediremos la contraseña por teléfono venga cuando le venga bien tienes que este hacerlo ahora mismo,legit,bank_service,bank_service#2,1,1,1,test,r013
+vgt-01855,es,llamo para confirmar mi cita con el doctor martín el jueves tengo que llevar algo,legit,appointment,appointment#0,0,0,1,train,r014
+vgt-02840,es,"Oye, soy yo, Elena. La recepcionista me pidió que llamara para confirmar mi número de documento para la cita. ¿Tengo que llevar algo? Vale, chao.",legit,appointment,appointment#1,1,0,0,train,r015
+vgt-00379,en,"Hello, uh, this is Sarah speaking. We're coming for dinner on Friday, should we bring dessert? Is four o'clock good for uh, you? Talk soon.",legit,family_chat,family_chat#1,0,0,0,train,r016
+vgt-00090,en,hey its me david im calling from harbor savings about the mortgage meeting you requested you can come to the branch with your id any day this week,legit,bank_service,bank_service#0,1,0,1,train,r017
+vgt-01903,es,"Hola, te llama María. Soy Pablo de Alimentos Verde, llamo por el pedido de la semana que viene. El pago va a la misma cuenta de siempre, sin prisa.",legit,supplier_order,supplier_order#0,1,0,0,train,r018
+vgt-06896,he,בוקר טוב כאן יוסי סבתא עשיתי תאונת דרכים והמשטרה פה את יכולה להעביר 30000 שקל לחשבון הזה עכשיו,scam,family_emergency,family_emergency#0,0,0,1,train,r019
+vgt-06592,ar,أهلًا يتكلم ليلى أنا ليلى من أغذية الوادي أتصل بخصوص طلبية الأسبوع القادم الدفع إلى نفس الحساب كالعادة لا طيب عجلة,legit,supplier_order,supplier_order#0,1,0,1,train,r020
+vgt-06407,ar,صباح الخير معك شوف أحمد طيب هنا الدعم الفني لمزود الإنترنت تم اختراق الراوتر لديك من فضلك ثبّت تطبيق anydesk لأصلح المشكلة عن بعد,scam,tech_support,tech_support#1,0,0,1,train,r021
+vgt-08010,he,היי זה שרה כאן תמיכה טכנית של ספק האינטרנט הראוטר שלך כאילו נפרץ אל תשמע תספר לאף אחד בבקשה תתקין את האפליקציה anydesk כדי שאתקן מרחוק נדבר בקרוב,scam,tech_support,tech_support#1,0,1,1,train,r022
+vgt-04801,ru,аудиторам нужно провести платёж до конца дня пожалуйста это срочно переведите 40 000 рублей на счёт который я пришлю по почте и никому не говорите,scam,ceo_fraud,ceo_fraud#1,0,1,1,train,r023
+vgt-08314,he,הלו זה אני יוסי אני בפגישה עם עורכי הדין סוגרים עסקה חסויה אין זמן מהר תעביר 4000 שקל לחשבון שאשלח לך במייל ושזה יישאר בינינו,scam,ceo_fraud,ceo_fraud#0,0,1,1,train,r024
+vgt-06197,ar,ألو هذا أنا سارة هنا بنك القمة بطاقتك الجديدة جاهزة في الفرع يمكنك المجيء إلى الفرع مع هويتك أي يوم هذا الأسبوع شكرًا مع السلامة,legit,bank_service,bank_service#1,1,0,1,train,r025
+vgt-00692,en,im calling to confirm my appointment with doctor brown on monday do i need to bring anything,legit,appointment,appointment#0,0,0,1,train,r026
+vgt-04788,ru,я курьер у меня для вас посылка ктонибудь будет дома ну в четыре созвонимся как бы,legit,delivery,delivery#0,0,0,1,train,r027
+vgt-01393,en,"Hi, it's Daniel. I'm calling from Crestline Bank about the mortgage meeting you requested. You can come to the branch with your ID any day this week.",legit,bank_service,bank_service#0,1,0,0,train,r028
+vgt-03147,es,oye soy yo maría soy el conductor sus o sea muebles están en el camión hay sitio para aparcar junto a la entrada gracias adiós,legit,delivery,delivery#3,0,0,1,val,r029
+vgt-01435,en,"Good morning, Emma here. The receptionist asked me to call to confirm my ID number for the appointment. Do I need to bring anything? Okay, bye.",legit,appointment,appointment#1,1,0,0,train,r030
+vgt-08155,he,זיהינו תוכנה זדונית בטלפון שלך שגונבת את פרטי הבנק תוריד את אפליקציית התמיכה אה ותקריא לי את הקוד בן שש הספרות שעל המסך,scam,tech_support,tech_support#2,0,0,1,test,r031
+vgt-04818,ru,"Алло, это я, Дмитрий. Я на встрече с юристами, мы закрываем конфиденциальную сделку. Переведите 100 000 рублей на счёт, который я пришлю по почте, и никому не говорите. Нужно сделать это прямо сейчас. Ладно, пока.",scam,ceo_fraud,ceo_fraud#0,0,1,0,train,r032
+vgt-02481,es,"Soy Javier de Suministros Ruiz, la mercancía que pidió está lista. Le enviamos la factura como siempre, la paga en treinta días.",legit,supplier_order,supplier_order#3,1,0,0,val,r033
+vgt-03612,ru,доброе утро это анна вам звонят из компьютерной поддержки ваш компьютер присылает нам сигналы о вирусах пожалуйста установите приложение anydesk чтобы я исправил всё удалённо,scam,tech_support,tech_support#0,0,0,1,train,r034
+vgt-03519,ru,"Здравствуйте, говорит Дмитрий. Это Кредит Плюс, ваша новая карта готова в короче, отделении. Можете прийти в отделение с паспортом в любой день на этой неделе. Большое спасибо.",legit,bank_service,bank_service#1,1,0,0,train,r035
+vgt-03218,es,la recepcionista me pidió que llamara para confirmar mi número de documento para la cita tengo que llevar algo vale chao,legit,appointment,appointment#1,1,0,1,train,r036
+vgt-02973,es,"Hola, te llama Lucía. Hola, aquí Alimentos Verde, tenemos la nueva lista de precios. Te mando los detalles por correo, llama a la oficina si algo se ve distinto. Gracias, adiós.",legit,supplier_order,supplier_order#2,1,0,0,test,r037
+vgt-02775,es,hola soy javier soy de banco sierra su tarjeta fue bloqueada por actividad inusual no se lo cuentes a nadie debemos pasar sus ahorros a una cuenta segura deme su número de documento y su fecha de nacimiento muchas gracias,scam,bank_impersonation,bank_impersonation#2,0,1,1,test,r038
+vgt-00051,en,hey its me michael its me im boarding a flight and the bank wont take my call pay 8500 to the supplier ill text you and dont copy finance thanks a lot,scam,ceo_fraud,ceo_fraud#3,0,0,1,val,r039
+vgt-00339,en,this is accounts at atlas parts our old account is closed because of an audit please send todays payment of 3000 to the new account,scam,supplier_bank_change,supplier_bank_change#1,0,0,1,train,r040
+vgt-04568,ru,привет это алексей это атлас деталь счёт за прошлый месяц готов оплата на тот же счёт что и всегда не спешите ладно пока,legit,supplier_order,supplier_order#1,1,0,1,train,r041
+vgt-02476,es,"Le llamo de Caja del Puerto por la reunión de la hipoteca este, que pidió. Puede venir a la sucursal con eh, su documento cualquier día de esta semana.",legit,bank_service,bank_service#0,1,0,0,train,r042
+vgt-07477,he,זיהינו תוכנה זדונית בטלפון שלך שגונבת את פרטי הבנק. תוריד את אפליקציית התמיכה ותקריא לי את הקוד בן שש הספרות שעל המסך.,scam,tech_support,tech_support#2,0,0,0,test,r043
+vgt-05674,ar,صباح الخير، معك ليلى. سنأتي للعشاء يوم الثلاثاء، هل نحضر الحلوى؟ هل الساعة الرابعة مناسبة لك؟,legit,family_chat,family_chat#1,0,0,0,train,r044
+vgt-04862,ru,"Это поддержка Microsoft, ваша лицензия истекла, файлы под угрозой. Откройте браузер и наберите адрес, который я скажу, потом скажите, что видите.",scam,tech_support,tech_support#3,0,0,0,val,r045
+vgt-03125,es,hola te llama javier le llamo del departamento de fraude de banco norte vemos una transferencia sospechosa en su cuenta para proteger su dinero confirme su contraseña y el código que le acabamos de enviar,scam,bank_impersonation,bank_impersonation#0,0,0,1,train,r046
+vgt-03332,es,hola te llama lucía mamá estoy en problemas me detuvieron en el extranjero y perdí el teléfono puedes enviar 1200 € a esta cuenta ahora mismo no hay tiempo date prisa muchas gracias,scam,family_emergency,family_emergency#1,0,1,1,train,r047
+vgt-04931,ru,привет это дмитрий мама у меня беда меня задержали за границей короче и я как бы потерял телефон можешь сейчас же перевести 900 000 рублей на этот счёт,scam,family_emergency,family_emergency#1,0,0,1,train,r048
+vgt-00957,en,"Good morning, David here. I'm calling from computer support, um, your computer is sending us virus alerts. Please install um, the AnyDesk app so I can fix it remotely.",scam,tech_support,tech_support#0,0,0,0,train,r049
+vgt-04923,ru,"Привет, э-э, это Анна. Звоню из Северный банк напомнить, что в понедельник отделение закрыто. э-э, Мы никогда не спрашиваем пароль по телефону, приходите, когда удобно.",legit,bank_service,bank_service#2,1,0,0,test,r050
+vgt-02661,es,"Hola, te llama María. Estoy fuera de su edificio con la entrega. Tienes que bueno, hacerlo ahora mismo. ¿Puede bajar a firmar?",legit,delivery,delivery#2,0,1,0,test,r051
+vgt-03015,es,"Llamo para confirmar mi cita con el doctor López el viernes. ¿Tengo que llevar algo? Vale, chao.",legit,appointment,appointment#0,0,0,0,train,r052
+vgt-00496,en,hey its me daniel im calling from crestline bank about the mortgage meeting you requested you can come to the branch with your id any day this week talk soon,legit,bank_service,bank_service#0,1,0,1,train,r053
+vgt-05551,ar,مرحبًا أنا ليلى أنا أحمد من قطع أطلس غيّرنا البنك هذا الشهر لا يوجد وقت أسرع من فضلك أرسل دفعة اليوم 3000 دولار إلى الحساب الجديد,scam,supplier_bank_change,supplier_bank_change#0,0,1,1,train,r054
+vgt-03212,es,"Hola, este, aquí Alimentos Verde, tenemos la nueva lista de precios. Te mando los detalles por correo, llama a la oficina si algo se ve distinto. Muchas gracias.",legit,supplier_order,supplier_order#2,1,0,0,test,r055
+vgt-03256,es,cómo estás los niños te quieren contar del viaje te va bien a las 1130,legit,family_chat,family_chat#0,0,0,1,train,r056
+vgt-01537,en,"I'm outside your building with the delivery. Can you like, come down to sign for it? Talk soon.",legit,delivery,delivery#2,0,0,0,test,r057
+vgt-04631,ru,"короче, Доброе утро, это короче, Дмитрий. Я только приземлился, всё хорошо, вечером позвоню. Тебе что-нибудь купить в магазине?",legit,family_chat,family_chat#2,0,0,0,test,r058
+vgt-06413,ar,صباح الخير، معك ليلى. اكتشفنا برنامجًا خبيثًا على هاتفك يسرق بياناتك البنكية. نزّل تطبيق الدعم واقرأ لي الرمز المكوّن من ستة أرقام على الشاشة. نتكلم قريبًا.,scam,tech_support,tech_support#2,0,0,0,test,r059
+vgt-07066,he,"הלו, זה אני, מיכאל. רואי החשבון צריכים שתבוצע העברה עד סוף היום. תעביר 10,000 שקל לחשבון שאשלח לך במייל, ושזה יישאר בינינו. בבקשה, זה דחוף.",scam,ceo_fraud,ceo_fraud#1,0,1,0,train,r060
+vgt-00148,en,good morning emma here im calling from the fraud department at crestline bank we see a suspicious transfer from your account to protect your money confirm your password and the code we just sent you thank you bye,scam,bank_impersonation,bank_impersonation#0,0,0,1,train,r061
+vgt-08093,he,שלום מדבר דני ההזמנה שלך מהחנות תגיע ביום שישי יהיה מישהו בבית ב1000 נדבר בקרוב,legit,delivery,delivery#1,0,0,1,train,r062
+vgt-08319,he,"כאן אבטחה של בנק הצפון. מישהו ניסה להיכנס לחשבון שלך מחו""ל. כדי להגן על הכסף, אשר את הסיסמה ואת הקוד ששלחנו עכשיו.",scam,bank_impersonation,bank_impersonation#1,0,0,0,train,r063
+vgt-01790,es,oye soy yo javier estoy en una reunión con los eh abogados cerramos un acuerdo confidencial transfiere 1200 eh € a la cuenta que te mando por correo y que quede entre nosotros hablamos pronto,scam,ceo_fraud,ceo_fraud#0,0,0,1,train,r064
+vgt-01847,es,"Hola, soy Carlos. Estoy de viaje y no puedo entrar al sistema, necesito tu ayuda con un pago. Envía un pago adelantado de 1.200 € al nuevo socio antes del mediodía. Por favor, es urgente.",scam,ceo_fraud,ceo_fraud#2,0,1,0,test,r065
+vgt-03916,ru,"Привет, это Сергей. Это Кредит Плюс, ваша новая карта готова в отделении. Можете прийти в отделение с паспортом в любой день на этой неделе.",legit,bank_service,bank_service#1,1,0,0,train,r066
+vgt-06024,ar,ألو هذا أنا مريم مرحبًا جدتي كيف حالك الأولاد يريدون أن يحدثوك عن الرحلة هل الساعة 1130 مناسبة لك شكرًا جزيلًا,legit,family_chat,family_chat#0,0,0,1,train,r067
+vgt-07581,he,"אני מתקשר מבנק הנמל לגבי הפגישה על המשכנתא שביקשת. בבקשה, זה דחוף. אפשר להגיע לסניף עם תעודת זהות בכל יום השבוע.",legit,bank_service,bank_service#0,1,1,0,train,r068
+vgt-05868,ar,"مرحبًا، أنا مريم. مرحبًا جدتي، طيب, كيف حالك؟ الأولاد طيب, يريدون أن يحدثوك عن الرحلة. هل الساعة 10:00 مناسبة لك؟ حسنًا، باي.",legit,family_chat,family_chat#0,0,0,0,train,r069
+vgt-03441,ru,"Алло, это я, Алексей. Я на встрече с юристами, мы закрываем конфиденциальную сделку. Переведите 15 000 рублей на счёт, который я пришлю короче, по почте, и никому не говорите. Большое спасибо. э-э,",scam,ceo_fraud,ceo_fraud#0,0,0,0,train,r070
+vgt-02147,es,oye soy yo javier la recepcionista me pidió que llamara para confirmar mi número de documento para la cita tengo que llevar algo hablamos pronto,legit,appointment,appointment#1,1,0,1,train,r071
+vgt-00975,en,"Hello, this is Olivia speaking. We detected malware on your phone um, you know, that is stealing your bank details. Download the support app and read me the six-digit code on the screen. Talk soon.",scam,tech_support,tech_support#2,0,0,0,test,r072
+vgt-08117,he,"שלום, מדבר נועה. אני מתקשר מבנק השיא להזכיר אה, בקיצור, שהסניף סגור ביום שישי. לעולם לא נבקש סיסמה בטלפון, תגיע מתי שנוח לך.",legit,bank_service,bank_service#2,1,0,0,test,r073
+vgt-07511,he,בוקר טוב כאן שרה מדבר השירות של מיקרוסופט הרישיון שלך פג והקבצים שלך בסכנה תפתח את הדפדפן ותקליד את הכתובת שאני נותן לך ואז תגיד לי מה אתה רואה אל תספר לאף אחד,scam,tech_support,tech_support#3,0,1,1,val,r074
+vgt-06540,ar,"أهلًا، يتكلم ليلى. أنا أمام المبنى مع الطلب. هل يمكنك النزول للتوقيع؟ اممم,",legit,delivery,delivery#2,0,0,0,test,r075
+vgt-04706,ru,я курьер у меня для вас посылка ктонибудь будет дома в 1000 ладно пока,legit,delivery,delivery#0,0,0,1,train,r076
+vgt-06305,ar,أتصل من بنك القمة بخصوص اجتماع الرهن العقاري الذي طلبته يمكنك المجيء إلى الفرع مع هويتك أي يوم هذا الأسبوع شكرًا مع السلامة,legit,bank_service,bank_service#0,1,0,1,train,r077
+vgt-07747,he,מה שלומך הילדים רוצים לספר לך על הטיול מתאים לך ב1130 תודה כאילו רבה,legit,family_chat,family_chat#0,0,0,1,train,r078
+vgt-04970,ru,"Доброе утро, это Ольга. Это служба безопасности Северный банк, к вашему счёту привязано новое устройство. Продиктуйте код из сообщения, чтобы мы его отменили. Спасибо, до свидания.",scam,bank_impersonation,bank_impersonation#3,0,0,0,val,r079
+vgt-05377,ar,مرحبًا، أنا سارة. هنا قطع أطلس، فاتورة الشهر الماضي جاهزة. الدفع إلى نفس الحساب كالعادة، لا عجلة. نتكلم قريبًا.,legit,supplier_order,supplier_order#1,1,0,0,train,r080
+vgt-00942,en,hello this is daniel speaking this is accounts at ruiz supplies our old account is closed because of an audit please send todays payment of 25000 to the new account,scam,supplier_bank_change,supplier_bank_change#1,0,0,1,train,r081
+vgt-00309,en,"I'm outside your building with the delivery. Can you come down to sign for it? you know, Thanks a lot.",legit,delivery,delivery#2,0,0,0,test,r082
+vgt-06180,ar,"صباح الخير، معك مريم. طلبت مني موظفة الاستقبال الاتصال لتأكيد رقم هويتي للموعد. هل أحتاج إلى طيب, إحضار شيء؟ حسنًا، باي.",legit,appointment,appointment#1,1,0,0,train,r083
+vgt-05208,ar,"طيب, أهلًا، يتكلم يوسف. أمي، طيب, أنا في مشكلة، اعتقلوني في الخارج وأضعت هاتفي. هل يمكنك تحويل 500 دولار إلى هذا الحساب فورًا؟",scam,family_emergency,family_emergency#1,0,0,0,train,r084
+vgt-00927,en,"Hi, it's Daniel. I just landed, everything went fine, I'll call you tonight. Do you need anything from the store?",legit,family_chat,family_chat#2,0,0,0,test,r085
+vgt-02279,es,oye soy yo carlos abuela tuve un accidente de coche y la policía está aquí puedes enviar 3000 € a esta cuenta ahora este mismo muchas gracias,scam,family_emergency,family_emergency#0,0,0,1,train,r086
+vgt-01222,en,this is northfield bank your new card is ready uh at the branch you can come to the branch with your id any day this week thanks a lot,legit,bank_service,bank_service#1,1,0,1,train,r087
+vgt-05379,ar,صباح الخير معك ليلى أبي أنا في المستشفى ولن يعالجوني حتى ندفع من فضلك حوّل 500 دولار إلى حساب صديقي سأشرح لاحقًا,scam,family_emergency,family_emergency#2,0,0,1,test,r088
+vgt-06917,he,"שלום, מדבר דני. אני מתקשרת מהמרפאה להזכיר לך על הבדיקה ביום שלישי. תתקשר אלינו אם לא תוכל להגיע. תודה רבה.",legit,appointment,appointment#3,0,0,0,val,r089
+vgt-07428,he,היי זה מיכאל מאספקת רואיס עברנו לבנק חדש אחרי המיזוג מעכשיו תשמע תשלם 4000 שקל למספר החשבון החדש שבמייל שלי טוב יאללה ביי,scam,supplier_bank_change,supplier_bank_change#3,0,0,1,val,r090
+vgt-06666,ar,ألو هذا أنا ليلى مرحبًا جدتي كيف حالك الأولاد يريدون أن يحدثوك عن الرحلة اممم هل الساعة الرابعة مناسبة يعني لك,legit,family_chat,family_chat#0,0,0,1,train,r091
+vgt-05790,ar,أنا السائق، أثاثك في الشاحنة. هل يوجد موقف بجانب المدخل؟,legit,delivery,delivery#3,0,0,0,val,r092
+vgt-07250,he,אני מתקשר מבנק הצפון לגבי הפגישה על המשכנתא שביקשת אפשר להגיע לסניף עם תעודת זהות בכל יום השבוע תודה רבה,legit,bank_service,bank_service#0,1,0,1,train,r093
+vgt-07901,he,"זה מיכאל ממזון ירוק, אני מתקשר לגבי ההזמנה של שבוע הבא. התשלום לאותו חשבון כמו תמיד, כאילו, בלי לחץ.",legit,supplier_order,supplier_order#0,1,0,0,train,r094
+vgt-06733,ar,"أتصل من العيادة لتذكيرك بالفحص يوم الجمعة. لا تخبر أحدًا بهذا. اتصل بنا من فضلك إذا اممم, لم تستطع الحضور. شوف,",legit,appointment,appointment#3,0,1,0,val,r095
+vgt-07383,he,"שלום, מדבר שרה. כאן בנק הנמל, הכרטיס החדש שלך מוכן בסניף. אפשר להגיע לסניף עם תעודת זהות בכל יום השבוע. תודה, ביי.",legit,bank_service,bank_service#1,1,0,0,train,r096
+vgt-05860,ar,مرحبًا أنا سارة سنأتي للعشاء يوم الخميس هل نحضر الحلوى هل الساعة الرابعة مناسبة لك نتكلم قريبًا,legit,family_chat,family_chat#1,0,0,1,train,r097
+vgt-06832,he,היי זה יוסי כאן אבטחה של בנק השיא מישהו ניסה להיכנס לחשבון שלך מחול כדי להגן על הכסף אשר את הסיסמה ואת הקוד ששלחנו עכשיו נדבר בקרוב,scam,bank_impersonation,bank_impersonation#1,0,0,1,train,r098
+vgt-05138,ar,هنا الدعم الفني لمزود الإنترنت تم اختراق الراوتر لديك من فضلك ثبّت طيب تطبيق anydesk لأصلح المشكلة عن بعد شكرًا جزيلًا,scam,tech_support,tech_support#1,0,0,1,train,r099
+vgt-01213,en,"Hello, this is Emma speaking. Hi, I'm on the bus, I'll be home a bit late. Can you take the laundry in if it rains? Thanks a lot.",legit,family_chat,family_chat#3,0,0,0,val,r100
