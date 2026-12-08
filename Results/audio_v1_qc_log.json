@@ -1,0 +1,4 @@
+{"dropped": {"real: duration": 40, "xtts: duration": 33, "knnvc: clipping": 10},
+ "notes": ["he: only 21 speakers with >= 9 clips -> test-only"],
+ "speaker_disjoint": true, "reference_not_in_eval": true, "files": 832, "eval_files": 659,
+ "speakers": {"en": 40, "he": 21}}

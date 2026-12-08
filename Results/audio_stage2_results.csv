@@ -1,0 +1,13 @@
+model,test_set,eer,eer_ci_low,eer_ci_high,min_dcf,auc,recall_at_1pct_fa
+S0_shortcut,en_clean,0.084,0.0,0.132,0.123,0.982,0.69
+S0_shortcut,en_phone,0.349,0.233,0.533,0.919,0.691,0.034
+S0_shortcut,he_clean,0.603,0.535,0.669,1.0,0.386,0.0
+S0_shortcut,he_phone,0.475,0.417,0.558,1.0,0.466,0.0
+C1_cnn_logmel,en_clean,0.016,0.0,0.098,0.061,0.998,1.0
+C1_cnn_logmel,en_phone,0.234,0.114,0.359,0.601,0.844,0.069
+C1_cnn_logmel,he_clean,0.319,0.231,0.36,0.765,0.788,0.0
+C1_cnn_logmel,he_phone,0.393,0.335,0.461,0.95,0.642,0.034
+A1_aasist_zeroshot,en_clean,0.383,0.268,0.535,1.0,0.6,0.034
+A1_aasist_zeroshot,en_phone,0.35,0.234,0.502,0.923,0.671,0.034
+A1_aasist_zeroshot,he_clean,0.422,0.347,0.473,1.0,0.59,0.009
+A1_aasist_zeroshot,he_phone,0.504,0.436,0.57,0.998,0.485,0.017

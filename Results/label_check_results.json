@@ -1,0 +1,20 @@
+{
+ "n": 100,
+ "per_lang": {
+  "ru": 20,
+  "en": 20,
+  "ar": 20,
+  "he": 20,
+  "es": 20
+ },
+ "n_scam": 39,
+ "agree": 100,
+ "disagree_ids": [],
+ "unnatural_counts": {
+  "pressure phrase in a legit call": 4,
+  "two different names (opener vs. core)": 2,
+  "gender agreement error (HE/AR)": 5
+ },
+ "unnatural_any": 11,
+ "reviewer": "Claude (LLM), blind to labels; not a human annotator"
+}

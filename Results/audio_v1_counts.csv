@@ -1,0 +1,9 @@
+lang,split,label,generator,files,speakers,minutes
+en,test,fake,xtts_v2,29,6,3.0
+en,test,real,bonafide,31,6,3.5
+en,train,fake,xtts_v2,145,28,15.6
+en,train,real,bonafide,148,28,16.3
+en,val,fake,xtts_v2,33,6,4.4
+en,val,real,bonafide,31,6,4.3
+he,test,fake,knn_vc,116,21,9.4
+he,test,real,bonafide,126,21,10.6
