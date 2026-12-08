@@ -1,9 +1,5 @@
 # Code
 
-Python files and notebooks. Planned for after the proposal is approved:
-
-- `data_generation/`: LLM call scripts, voice cloning (XTTS-v2), TTS + voice conversion (MMS-TTS + kNN-VC), phone simulation
-- `detection/`: CNN baseline, XLS-R fine-tuning, AASIST zero-shot
-- `verification/`: ECAPA-TDNN speaker verification
-- `fusion/`: score fusion and decision thresholds
-- `evaluation/`: metrics, ablation, confidence intervals
+- `text_pilot/`: text generator and baselines. `generate_v1.py` + `experiments_v1.py` reproduce the mid-term text numbers; `label_check_blind.py` runs the label check.
+- `audio/VoiceGuard_stage1_audio_v1.ipynb`: builds audio set v1 in Colab (XTTS-v2 clones, kNN-VC, phone simulation, QC, speaker-disjoint splits).
+- `audio/VoiceGuard_stage2_detection.ipynb`: stage 2 detectors (shortcut check, CNN on log-mel, AASIST zero-shot) and metrics.
