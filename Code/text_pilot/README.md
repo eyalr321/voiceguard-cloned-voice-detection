@@ -37,3 +37,13 @@ Both scripts use seed 42, so the numbers repeat exactly. A copy of the generated
 ## Known limitation
 
 Money amounts (3+ digits) appear only in scam templates; legit calls contain only times. In an unseen script, the model catches only scams with an amount. Next version: add amounts to legit calls (invoices, orders).
+
+## v1 (mid-term)
+
+```
+python generate_v1.py      # -> data_v1.csv: validation rebuilt from its own templates (templates_val.py)
+python experiments_v1.py   # -> results_v1.json (Results/text_pilot_results_v1.json)
+python label_check_blind.py
+```
+
+v1 replaces the validation set with validation-only templates, so validation shares no sentence with train or test. The threshold (0.58) is tuned there. It also adds bootstrap CIs, a near-duplicate check and a digit-shortcut test.
