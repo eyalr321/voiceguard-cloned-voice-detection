@@ -87,6 +87,6 @@ Notebook: [`Code/audio/VoiceGuard_stage3_itw_xlsr.ipynb`](Code/audio/). Same pre
 | 1. Real audio v1 (EN LibriSpeech + XTTS-v2, HE Common Voice + kNN-VC, phone simulation) | Done, Dec 7 |
 | 2. Detection baselines: CNN on log-mel, AASIST zero-shot, shortcut check | Done, Dec 7 |
 | 3. English from In-the-Wild, same preprocessing for all clips, XLS-R fine-tuned with phone augmentation | Dec 28, 2026 |
-| 4. Speaker verification (ECAPA-TDNN) + fusion; replays and impostors | Jan 4, 2027 |
+| 4. Speaker verification (ECAPA-TDNN) + fusion; impostors and clones; integration test (notebook ready: `Code/audio/VoiceGuard_stage4_verification_fusion.ipynb`) | Jan 4, 2027 |
 | 5. Final evaluation | Jan 11, 2027 |
 | 6. Report and final presentation | Course deadline |
