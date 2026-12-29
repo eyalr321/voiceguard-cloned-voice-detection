@@ -10,7 +10,7 @@ GenAI course project · Eyal Raveh
 
 Voice cloning lets a scammer sound like someone you trust. In 2019 the CEO of a UK energy firm sent [€220,000](https://incidentdatabase.ai/reports/1653/) after a call in his boss's cloned voice. In a 2025 Gartner survey of security leaders, [44% of businesses](https://www.theregister.com/2025/09/23/gartner_ai_attack/) reported at least one deepfake audio call against their staff.
 
-A small business is an easy target. It pays suppliers after a phone call and has no voice-security tool, so it recognises callers by ear. Published detectors are mostly tested on clean English audio, not on a compressed phone line or in Hebrew.
+A small business is an easy target. It pays suppliers after a phone call and has no voice-security tool, so it recognises callers by ear. None of the four detection studies reviewed for this project ([ASVspoof 5](https://arxiv.org/abs/2408.08739), [MLAAD](https://arxiv.org/abs/2401.09512), [Marek et al.](https://arxiv.org/abs/2412.17924), [XMAD-Bench](https://arxiv.org/abs/2506.00462)) tests Hebrew on a phone line.
 
 ## Problem statement
 
