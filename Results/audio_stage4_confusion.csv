@@ -1,0 +1,13 @@
+test,true,pred_real,pred_impostor,pred_clone
+EN clean,real,26,0,5
+EN clean,impostor,0,133,22
+EN clean,clone,17,0,12
+EN phone,real,24,3,4
+EN phone,impostor,4,143,8
+EN phone,clone,20,0,9
+HE clean,real,47,17,62
+HE clean,impostor,0,570,60
+HE clean,clone,9,54,53
+HE phone,real,53,29,44
+HE phone,impostor,10,571,49
+HE phone,clone,50,25,41

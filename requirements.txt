@@ -1,0 +1,13 @@
+# Python 3.11 or newer. Stage 1 (making the clones) also needs: coqui-tts, torchaudio
+numpy
+pandas
+scipy
+scikit-learn
+librosa>=0.10
+soundfile
+torch>=2.3
+transformers>=4.43,<5
+speechbrain
+pyyaml
+matplotlib
+pytest

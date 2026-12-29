@@ -1,0 +1,13 @@
+checks,test,macro_F1
+ASV only,EN clean,0.529
+ASV only,EN phone,0.602
+ASV only,HE clean,0.607
+ASV only,HE phone,0.535
+CM only,EN clean,0.191
+CM only,EN phone,0.332
+CM only,HE clean,0.138
+CM only,HE phone,0.268
+ASV + CM,EN clean,0.66
+ASV + CM,EN phone,0.639
+ASV + CM,HE clean,0.593
+ASV + CM,HE phone,0.56

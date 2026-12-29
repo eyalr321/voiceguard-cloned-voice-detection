@@ -1,0 +1,17 @@
+test,system,n_target,n_impostor,n_spoof,ASV_EER,SPF_EER,SASV_EER
+EN test clean,ASV only (ECAPA),31,155,29,0.0,0.383,0.127
+EN test clean,CM only (XLS-R),31,155,29,0.5,0.299,0.478
+EN test clean,Fusion: average,31,155,29,0.003,0.316,0.097
+EN test clean,Fusion: logistic regression,31,155,29,0.0,0.35,0.1
+EN test phone,ASV only (ECAPA),31,155,29,0.065,0.484,0.154
+EN test phone,CM only (XLS-R),31,155,29,0.5,0.468,0.489
+EN test phone,Fusion: average,31,155,29,0.103,0.417,0.159
+EN test phone,Fusion: logistic regression,31,155,29,0.068,0.35,0.159
+HE test clean,ASV only (ECAPA),126,630,116,0.008,0.252,0.096
+HE test clean,CM only (XLS-R),126,630,116,0.5,0.351,0.481
+HE test clean,Fusion: average,126,630,116,0.32,0.347,0.314
+HE test clean,Fusion: logistic regression,126,630,116,0.193,0.339,0.212
+HE test phone,ASV only (ECAPA),126,630,116,0.08,0.446,0.157
+HE test phone,CM only (XLS-R),126,630,116,0.5,0.537,0.505
+HE test phone,Fusion: average,126,630,116,0.363,0.525,0.389
+HE test phone,Fusion: logistic regression,126,630,116,0.271,0.517,0.302

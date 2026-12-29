@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+results/runs/
+results/sweep/
+__pycache__/
+.pytest_cache/
+.env
+*.pt

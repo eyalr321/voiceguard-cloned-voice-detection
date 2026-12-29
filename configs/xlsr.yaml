@@ -1,0 +1,10 @@
+model: xlsr           # X1, facebook/wav2vec2-xls-r-300m, conv front end frozen
+train_on: clean
+lr: 0.00001           # encoder
+head_lr: 0.001
+dropout: 0.2
+weight_decay: 0.0001
+batch: 8
+epochs: 5
+phone_p: 0.5          # half of the clips get the phone simulation
+seed: 42

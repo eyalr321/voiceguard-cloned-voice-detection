@@ -1,0 +1,5 @@
+base: configs/cnn.yaml
+grid:
+  lr: [0.0003, 0.001, 0.003]
+  dropout: [0.1, 0.3, 0.5]
+seeds: [1, 2, 3, 4, 5]

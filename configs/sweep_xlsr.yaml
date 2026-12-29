@@ -1,0 +1,4 @@
+base: configs/xlsr.yaml
+grid:
+  lr: [0.000005, 0.00001, 0.00003]
+seeds: [1, 2, 3]
