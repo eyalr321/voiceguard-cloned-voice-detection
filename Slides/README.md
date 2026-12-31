@@ -8,5 +8,5 @@ Presentation decks in PPT and PDF format.
 | Project Proposal VoiceGuard (revised).pdf | Project proposal |
 | VoiceGuard Mid-Term Presentation (revised).pptx | Mid-term |
 | VoiceGuard Mid-Term Presentation (revised).pdf | Mid-term |
-
-The final deck will be added here at the end of the project.
+| VoiceGuard Final Presentation.pptx | Final, editable, with speaker notes in Hebrew |
+| VoiceGuard Final Presentation.pdf | Final |

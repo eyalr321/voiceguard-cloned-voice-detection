@@ -4,6 +4,8 @@ A research prototype that takes a recorded call and the supplier the caller clai
 
 GenAI course project · Eyal Raveh
 
+[Final slides (PDF)](Slides/VoiceGuard%20Final%20Presentation.pdf) · [PowerPoint](Slides/VoiceGuard%20Final%20Presentation.pptx) · [Final report](Report/VoiceGuard%20Final%20Report.pdf)
+
 ![Visual abstract: call audio, detector, speaker verification, decision, and the main results](Visuals/visual_abstract.png)
 
 ## Motivation
@@ -214,6 +216,7 @@ Expected output of `src.evaluate`: one row per test condition with the clip coun
 | `Data/` | Data notes; audio is downloaded or rebuilt |
 | `Results/` | CSV and JSON results of each stage |
 | `Slides/` | Proposal, mid-term and final presentations |
+| `Report/` | Final report |
 | `Visuals/` | Visual abstract, pipeline and result figures |
 
 `Code/text_pilot/`, `Data/voiceguard_text_*.csv`, `Data/label_check_sample.csv` and the `text_pilot_*` and `label_check_*` results belong to an early text pilot. It is **not part of the project** and is kept only as a record.
