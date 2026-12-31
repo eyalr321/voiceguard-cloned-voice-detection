@@ -147,6 +147,7 @@ Full metrics: [`Results/audio_stage4_results.csv`](Results/audio_stage4_results.
 
 - Verification stops human impostors; its target (EER ≤ 5%) is met on clean audio and missed on the phone. Clones fool it.
 - Fusion gives no clear gain in English and is worse in Hebrew. The detector does not carry over to our clones, even in clean English (EER 0.299).
+- Using the detector's log-odds instead of its probability does not fix this: with logistic regression, EER is 0.100, 0.135, 0.206 and 0.318 in the four conditions. This check was decided after seeing the test results, so it is exploratory: [`Results/fusion_logodds.csv`](Results/fusion_logodds.csv).
 - The proposal's system target (FAR ≤ 1% with FRR ≤ 10%) is **not met**. One decision takes 0.06 s on a T4.
 
 ![Confusion matrices of the call type](Visuals/call_type_confusion.png)
@@ -160,7 +161,7 @@ Counts: [`Results/audio_stage4_confusion.csv`](Results/audio_stage4_confusion.cs
 | Phone line | Round 1 CNN: 0.016 → 0.234 | The band limit and noise remove high-frequency traces |
 | Clones that sound right | Clone and real call of `en_8297` both match at 0.72 | A good clone copies exactly what verification measures |
 | New generator | XLS-R: 0.072 on In-the-Wild, 0.299 on XTTS-v2 clones | It learned the traces of the generators it was trained on |
-| Fusion in Hebrew | EER 0.096 → 0.212 | Validation detector scores barely vary, so scaling blows up small changes |
+| Fusion in Hebrew | EER 0.096 → 0.212 | The detector separates real from cloned Hebrew poorly (EER 0.351). Rescaling its score did not help (0.206) |
 | Near-perfect round 1 score | S0 reaches 0.084 without hearing the voice | Real and cloned clips came from different pipelines |
 
 ## Reproduce
@@ -182,7 +183,7 @@ python -m pytest tests
 | [Stage 2](https://colab.research.google.com/github/eyalr321/voiceguard-cloned-voice-detection/blob/main/Code/audio/VoiceGuard_stage2_detection.ipynb) | Round 1 detectors |
 | [Stage 3](https://colab.research.google.com/github/eyalr321/voiceguard-cloned-voice-detection/blob/main/Code/audio/VoiceGuard_stage3_itw_xlsr.ipynb) | Round 2 detectors |
 | [Stage 4](https://colab.research.google.com/github/eyalr321/voiceguard-cloned-voice-detection/blob/main/Code/audio/VoiceGuard_stage4_verification_fusion.ipynb) | Verification, fusion, decisions, 20-call integration test |
-| [Stage 5](https://colab.research.google.com/github/eyalr321/voiceguard-cloned-voice-detection/blob/main/Code/audio/VoiceGuard_stage5_tuning_seeds.ipynb) | Hyperparameter search and repeated runs (results pending) |
+| [Stage 5](https://colab.research.google.com/github/eyalr321/voiceguard-cloned-voice-detection/blob/main/Code/audio/VoiceGuard_stage5_tuning_seeds.ipynb) | Log-odds fusion (done); hyperparameter search and repeated runs (results pending) |
 
 **The same training from the command line:**
 

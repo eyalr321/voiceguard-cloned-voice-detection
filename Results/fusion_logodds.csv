@@ -1,0 +1,9 @@
+test,verification,average,logistic,detector_score
+EN clean,0.127,0.097,0.1,probability
+EN phone,0.154,0.159,0.159,probability
+HE clean,0.096,0.314,0.212,probability
+HE phone,0.157,0.389,0.302,probability
+EN clean,0.127,0.078,0.1,log-odds
+EN phone,0.154,0.168,0.135,log-odds
+HE clean,0.096,0.293,0.206,log-odds
+HE phone,0.157,0.415,0.318,log-odds

@@ -14,3 +14,4 @@
 | `audio_stage4_call_type_f1.csv` | Macro-F1 for genuine / impostor / clone |
 | `audio_stage4_confusion.csv` | Confusion matrices of the call type, verification + detector |
 | `audio_stage4_integration_test.csv` | 20 held-out calls scored end to end |
+| `fusion_logodds.csv` | Whole-system EER with the detector score as probability or as log-odds (exploratory) |
